@@ -47,6 +47,7 @@ jobs:
           SESSION_COOKIES: ${{ secrets.SESSION_COOKIES }}
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          SERVER_ID: ${{ vars.SERVER_ID }} 
           # 浏览器时区必须与代理出口地区一致：本节点是美国 IP，故用美西时区。
           # 若不匹配（如美国节点配 Asia/Shanghai），时区本身就构成机器人信号。
           # 换节点后记得同步改这里；留空则不设（回落 runner 的 UTC）。
